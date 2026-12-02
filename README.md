@@ -1,1 +1,1 @@
-https://learnwithkarthik.github.io/gcp-networking-visual/
+https://learnwithkarthik.github.io/networking-visual/
